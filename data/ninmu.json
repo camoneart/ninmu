@@ -1,0 +1,181 @@
+{
+  "version": "1.0.0",
+  "projectName": "ninmu",
+  "fuda": [
+    {
+      "id": "fuda-fire",
+      "name": "火遁",
+      "color": "#C41E3A",
+      "icon": "flame"
+    },
+    {
+      "id": "fuda-wind",
+      "name": "風遁",
+      "color": "#4A7A2E",
+      "icon": "wind"
+    },
+    {
+      "id": "fuda-water",
+      "name": "水遁",
+      "color": "#2563EB",
+      "icon": "droplets"
+    },
+    {
+      "id": "fuda-earth",
+      "name": "土遁",
+      "color": "#8B6914",
+      "icon": "mountain"
+    },
+    {
+      "id": "fuda-lightning",
+      "name": "雷遁",
+      "color": "#EAB308",
+      "icon": "zap"
+    },
+    {
+      "id": "fuda-bug",
+      "name": "蟲",
+      "color": "#DC2626",
+      "icon": "bug"
+    },
+    {
+      "id": "fuda-feature",
+      "name": "新術",
+      "color": "#7C3AED",
+      "icon": "sparkles"
+    },
+    {
+      "id": "fuda-docs",
+      "name": "巻物",
+      "color": "#0891B2",
+      "icon": "scroll"
+    }
+  ],
+  "ninmu": [
+    {
+      "id": "ninmu-001",
+      "subject": "木ノ葉の里の防壁を確認する",
+      "description": "里の外壁の整備状況を確認し、損傷箇所を報告する D級任務。",
+      "status": "completed",
+      "owner": "camone",
+      "blocks": [],
+      "blockedBy": [],
+      "metadata": {},
+      "fuda": [
+        {
+          "id": "fuda-earth",
+          "name": "土遁",
+          "color": "#8B6914",
+          "icon": "mountain"
+        }
+      ],
+      "rank": 1,
+      "priority": "D",
+      "createdAt": "2026-02-18T10:00:00.000Z",
+      "updatedAt": "2026-02-18T14:00:00.000Z"
+    },
+    {
+      "id": "ninmu-002",
+      "subject": "忍術データベースの設計",
+      "description": "全忍術の情報を体系的に整理するデータベースの設計を行う。チャクラ属性、難易度、発動条件を含む。",
+      "status": "completed",
+      "owner": "camone",
+      "activeForm": "データベーススキーマを設計中",
+      "blocks": [
+        "ninmu-003"
+      ],
+      "blockedBy": [],
+      "metadata": {},
+      "fuda": [
+        {
+          "id": "fuda-feature",
+          "name": "新術",
+          "color": "#7C3AED",
+          "icon": "sparkles"
+        },
+        {
+          "id": "fuda-docs",
+          "name": "巻物",
+          "color": "#0891B2",
+          "icon": "scroll"
+        }
+      ],
+      "rank": 1,
+      "priority": "A",
+      "createdAt": "2026-02-18T10:30:00.000Z",
+      "updatedAt": "2026-02-18T08:12:30.905Z"
+    },
+    {
+      "id": "ninmu-003",
+      "subject": "忍術API エンドポイントの実装",
+      "description": "設計したデータベーススキーマに基づいて、CRUD APIを実装する。認証にはチャクラ署名を使用。",
+      "status": "todo",
+      "blocks": [],
+      "blockedBy": [
+        "ninmu-002"
+      ],
+      "metadata": {},
+      "fuda": [
+        {
+          "id": "fuda-feature",
+          "name": "新術",
+          "color": "#7C3AED",
+          "icon": "sparkles"
+        }
+      ],
+      "rank": 2,
+      "priority": "A",
+      "createdAt": "2026-02-18T11:00:00.000Z",
+      "updatedAt": "2026-02-18T11:00:00.000Z"
+    },
+    {
+      "id": "ninmu-004",
+      "subject": "影分身によるテスト自動化",
+      "description": "影分身の術のようにテストを並列実行する自動化フレームワークを構築する。",
+      "status": "backlog",
+      "blocks": [],
+      "blockedBy": [],
+      "metadata": {},
+      "fuda": [
+        {
+          "id": "fuda-wind",
+          "name": "風遁",
+          "color": "#4A7A2E",
+          "icon": "wind"
+        }
+      ],
+      "rank": 1,
+      "priority": "B",
+      "createdAt": "2026-02-18T12:00:00.000Z",
+      "updatedAt": "2026-02-18T12:00:00.000Z"
+    },
+    {
+      "id": "ninmu-005",
+      "subject": "チャクラフロー最適化（パフォーマンス改善）",
+      "description": "アプリケーションのレンダリングパフォーマンスを最適化する S級任務。メモリリークの調査と修正を含む。",
+      "status": "todo",
+      "blocks": [],
+      "blockedBy": [],
+      "metadata": {},
+      "fuda": [
+        {
+          "id": "fuda-lightning",
+          "name": "雷遁",
+          "color": "#EAB308",
+          "icon": "zap"
+        },
+        {
+          "id": "fuda-bug",
+          "name": "蟲",
+          "color": "#DC2626",
+          "icon": "bug"
+        }
+      ],
+      "rank": 3,
+      "priority": "S",
+      "createdAt": "2026-02-18T13:00:00.000Z",
+      "updatedAt": "2026-02-18T13:00:00.000Z"
+    }
+  ],
+  "lastUpdated": "2026-02-18T08:12:30.905Z"
+}
